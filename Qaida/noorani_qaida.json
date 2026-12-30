@@ -2,7 +2,7 @@
   "name_en": "Noorani Qaida",
   "name_ur": "نورانی قاعدہ",
   "name_ar": "القاعدة النورانية",
-  "version": 1,
+  "version": 2,
   "total_lessons": 14,
   "lessons": [
     {
@@ -20,6 +20,27 @@
           "forms": {
             "isolated": "ا",
             "final": "ـا"
+          },
+          "order": 1,
+          "audio_key": "letter_01",
+          "transliteration": "ā",
+          "ipa": "aː",
+          "makhraj_id": "jawf",
+          "makhraj_en": "Empty space of the mouth and throat (as a madd letter)",
+          "makhraj_ur": "منہ اور حلق کا خالی حصہ (بطور حرفِ مد)",
+          "weight": "variable",
+          "laam_class": "qamari",
+          "qalqalah": false,
+          "similar_letters": [
+            "ء"
+          ],
+          "tip_en": "Alif has no sound of its own; it carries a hamzah or lengthens a fatha.",
+          "tip_ur": "الف کی اپنی کوئی آواز نہیں؛ یہ ہمزہ اٹھاتا ہے یا زبر کو لمبا کرتا ہے۔",
+          "example_word": {
+            "ar": "أَحَدٌ",
+            "meaning_en": "one",
+            "meaning_ur": "ایک",
+            "ref": "3:73"
           }
         },
         {
@@ -31,6 +52,27 @@
             "initial": "بـ",
             "medial": "ـبـ",
             "final": "ـب"
+          },
+          "order": 2,
+          "audio_key": "letter_02",
+          "transliteration": "b",
+          "ipa": "b",
+          "makhraj_id": "lips",
+          "makhraj_en": "Wet part of both lips pressed together",
+          "makhraj_ur": "دونوں ہونٹوں کا تر حصہ ملانے سے",
+          "weight": "light",
+          "laam_class": "qamari",
+          "qalqalah": true,
+          "similar_letters": [
+            "م"
+          ],
+          "tip_en": "Close both lips firmly.",
+          "tip_ur": "دونوں ہونٹ اچھی طرح بند کریں۔",
+          "example_word": {
+            "ar": "بَشَرٌ",
+            "meaning_en": "a human being",
+            "meaning_ur": "انسان",
+            "ref": "3:47"
           }
         },
         {
@@ -42,6 +84,27 @@
             "initial": "تـ",
             "medial": "ـتـ",
             "final": "ـت"
+          },
+          "order": 3,
+          "audio_key": "letter_03",
+          "transliteration": "t",
+          "ipa": "t",
+          "makhraj_id": "tongue",
+          "makhraj_en": "Tip of tongue on the roots of the upper front teeth",
+          "makhraj_ur": "زبان کی نوک اوپر کے اگلے دانتوں کی جڑ سے",
+          "weight": "light",
+          "laam_class": "shamsi",
+          "qalqalah": false,
+          "similar_letters": [
+            "ط"
+          ],
+          "tip_en": "A light sound; do not make it heavy like ط.",
+          "tip_ur": "باریک پڑھیں، ط کی طرح موٹا نہ کریں۔",
+          "example_word": {
+            "ar": "تِلْكَ",
+            "meaning_en": "that",
+            "meaning_ur": "وہ",
+            "ref": "2:111"
           }
         },
         {
@@ -53,6 +116,28 @@
             "initial": "ثـ",
             "medial": "ـثـ",
             "final": "ـث"
+          },
+          "order": 4,
+          "audio_key": "letter_04",
+          "transliteration": "th",
+          "ipa": "θ",
+          "makhraj_id": "tongue",
+          "makhraj_en": "Tip of tongue on the edges of the upper front teeth",
+          "makhraj_ur": "زبان کی نوک اوپر کے اگلے دانتوں کے کنارے سے",
+          "weight": "light",
+          "laam_class": "shamsi",
+          "qalqalah": false,
+          "similar_letters": [
+            "س",
+            "ص"
+          ],
+          "tip_en": "Soft, like 'th' in 'think'. Do not read it as س.",
+          "tip_ur": "نرم آواز؛ س کی طرح نہ پڑھیں۔",
+          "example_word": {
+            "ar": "ثُمَّ",
+            "meaning_en": "then",
+            "meaning_ur": "پھر",
+            "ref": "2:28"
           }
         },
         {
@@ -64,6 +149,25 @@
             "initial": "جـ",
             "medial": "ـجـ",
             "final": "ـج"
+          },
+          "order": 5,
+          "audio_key": "letter_05",
+          "transliteration": "j",
+          "ipa": "dʒ",
+          "makhraj_id": "tongue",
+          "makhraj_en": "Middle of tongue against the palate",
+          "makhraj_ur": "زبان کا درمیان اور اوپر کا تالو",
+          "weight": "light",
+          "laam_class": "qamari",
+          "qalqalah": true,
+          "similar_letters": [],
+          "tip_en": "A firm sound with no breath.",
+          "tip_ur": "مضبوط آواز، سانس جاری نہ ہو۔",
+          "example_word": {
+            "ar": "جَعَلَ",
+            "meaning_en": "He made",
+            "meaning_ur": "اس نے بنایا",
+            "ref": "2:22"
           }
         },
         {
@@ -75,6 +179,27 @@
             "initial": "حـ",
             "medial": "ـحـ",
             "final": "ـح"
+          },
+          "order": 6,
+          "audio_key": "letter_06",
+          "transliteration": "ḥ",
+          "ipa": "ħ",
+          "makhraj_id": "throat_middle",
+          "makhraj_en": "Middle of the throat",
+          "makhraj_ur": "حلق کا درمیان",
+          "weight": "light",
+          "laam_class": "qamari",
+          "qalqalah": false,
+          "similar_letters": [
+            "ہ"
+          ],
+          "tip_en": "A clear breathy sound from mid-throat; not ہ.",
+          "tip_ur": "حلق کے درمیان سے صاف آواز؛ ہ نہ بنے۔",
+          "example_word": {
+            "ar": "حَسَنَةً",
+            "meaning_en": "a good thing",
+            "meaning_ur": "بھلائی",
+            "ref": "2:201"
           }
         },
         {
@@ -86,6 +211,27 @@
             "initial": "خـ",
             "medial": "ـخـ",
             "final": "ـخ"
+          },
+          "order": 7,
+          "audio_key": "letter_07",
+          "transliteration": "kh",
+          "ipa": "x",
+          "makhraj_id": "throat_upper",
+          "makhraj_en": "Upper throat, nearest the mouth",
+          "makhraj_ur": "حلق کا منہ سے قریب حصہ",
+          "weight": "heavy",
+          "laam_class": "qamari",
+          "qalqalah": false,
+          "similar_letters": [
+            "ح"
+          ],
+          "tip_en": "A heavy, rasping sound.",
+          "tip_ur": "موٹی، رگڑ والی آواز۔",
+          "example_word": {
+            "ar": "خَلَقَ",
+            "meaning_en": "He created",
+            "meaning_ur": "اس نے پیدا کیا",
+            "ref": "2:29"
           }
         },
         {
@@ -95,6 +241,27 @@
           "forms": {
             "isolated": "د",
             "final": "ـد"
+          },
+          "order": 8,
+          "audio_key": "letter_08",
+          "transliteration": "d",
+          "ipa": "d",
+          "makhraj_id": "tongue",
+          "makhraj_en": "Tip of tongue on the roots of the upper front teeth",
+          "makhraj_ur": "زبان کی نوک اوپر کے اگلے دانتوں کی جڑ سے",
+          "weight": "light",
+          "laam_class": "shamsi",
+          "qalqalah": true,
+          "similar_letters": [
+            "ض"
+          ],
+          "tip_en": "Light; do not make it heavy like ض.",
+          "tip_ur": "باریک پڑھیں، ض کی طرح موٹا نہ کریں۔",
+          "example_word": {
+            "ar": "دِينِ",
+            "meaning_en": "religion, judgement",
+            "meaning_ur": "دین، بدلہ",
+            "ref": "3:83"
           }
         },
         {
@@ -104,6 +271,28 @@
           "forms": {
             "isolated": "ذ",
             "final": "ـذ"
+          },
+          "order": 9,
+          "audio_key": "letter_09",
+          "transliteration": "dh",
+          "ipa": "ð",
+          "makhraj_id": "tongue",
+          "makhraj_en": "Tip of tongue on the edges of the upper front teeth",
+          "makhraj_ur": "زبان کی نوک اوپر کے اگلے دانتوں کے کنارے سے",
+          "weight": "light",
+          "laam_class": "shamsi",
+          "qalqalah": false,
+          "similar_letters": [
+            "ز",
+            "ظ"
+          ],
+          "tip_en": "Soft, like 'th' in 'this'. Do not read it as ز.",
+          "tip_ur": "نرم آواز؛ ز کی طرح نہ پڑھیں۔",
+          "example_word": {
+            "ar": "ذَٰلِكَ",
+            "meaning_en": "that",
+            "meaning_ur": "وہ",
+            "ref": "2:2"
           }
         },
         {
@@ -113,6 +302,25 @@
           "forms": {
             "isolated": "ر",
             "final": "ـر"
+          },
+          "order": 10,
+          "audio_key": "letter_10",
+          "transliteration": "r",
+          "ipa": "r",
+          "makhraj_id": "tongue",
+          "makhraj_en": "Tip of tongue (slightly its back) against the gums of the upper front teeth",
+          "makhraj_ur": "زبان کی نوک (پشت کی طرف) اور اوپر کے دانتوں کے مسوڑھے",
+          "weight": "variable",
+          "laam_class": "shamsi",
+          "qalqalah": false,
+          "similar_letters": [],
+          "tip_en": "Do not roll it repeatedly.",
+          "tip_ur": "بار بار تکرار نہ کریں۔",
+          "example_word": {
+            "ar": "رَبِّ",
+            "meaning_en": "Lord",
+            "meaning_ur": "رب",
+            "ref": "1:2"
           }
         },
         {
@@ -122,6 +330,28 @@
           "forms": {
             "isolated": "ز",
             "final": "ـز"
+          },
+          "order": 11,
+          "audio_key": "letter_11",
+          "transliteration": "z",
+          "ipa": "z",
+          "makhraj_id": "tongue",
+          "makhraj_en": "Tip of tongue near the edges of the lower front teeth",
+          "makhraj_ur": "زبان کی نوک نیچے کے اگلے دانتوں کے کنارے کے قریب",
+          "weight": "light",
+          "laam_class": "shamsi",
+          "qalqalah": false,
+          "similar_letters": [
+            "ذ",
+            "ظ"
+          ],
+          "tip_en": "Has a buzzing, whistling quality.",
+          "tip_ur": "سیٹی جیسی آواز کے ساتھ۔",
+          "example_word": {
+            "ar": "زَكَرِيَّا",
+            "meaning_en": "Zakariyya",
+            "meaning_ur": "زکریا",
+            "ref": "3:37"
           }
         },
         {
@@ -133,6 +363,28 @@
             "initial": "سـ",
             "medial": "ـسـ",
             "final": "ـس"
+          },
+          "order": 12,
+          "audio_key": "letter_12",
+          "transliteration": "s",
+          "ipa": "s",
+          "makhraj_id": "tongue",
+          "makhraj_en": "Tip of tongue near the edges of the lower front teeth",
+          "makhraj_ur": "زبان کی نوک نیچے کے اگلے دانتوں کے کنارے کے قریب",
+          "weight": "light",
+          "laam_class": "shamsi",
+          "qalqalah": false,
+          "similar_letters": [
+            "ص",
+            "ث"
+          ],
+          "tip_en": "Light, with a whistle.",
+          "tip_ur": "باریک، سیٹی کے ساتھ۔",
+          "example_word": {
+            "ar": "سَلَامٌ",
+            "meaning_en": "peace",
+            "meaning_ur": "سلامتی",
+            "ref": "6:54"
           }
         },
         {
@@ -144,6 +396,27 @@
             "initial": "شـ",
             "medial": "ـشـ",
             "final": "ـش"
+          },
+          "order": 13,
+          "audio_key": "letter_13",
+          "transliteration": "sh",
+          "ipa": "ʃ",
+          "makhraj_id": "tongue",
+          "makhraj_en": "Middle of tongue against the palate",
+          "makhraj_ur": "زبان کا درمیان اور اوپر کا تالو",
+          "weight": "light",
+          "laam_class": "shamsi",
+          "qalqalah": false,
+          "similar_letters": [
+            "س"
+          ],
+          "tip_en": "Let the breath spread through the mouth.",
+          "tip_ur": "آواز منہ میں پھیلے۔",
+          "example_word": {
+            "ar": "شَهْرُ",
+            "meaning_en": "month",
+            "meaning_ur": "مہینہ",
+            "ref": "2:185"
           }
         },
         {
@@ -155,6 +428,28 @@
             "initial": "صـ",
             "medial": "ـصـ",
             "final": "ـص"
+          },
+          "order": 14,
+          "audio_key": "letter_14",
+          "transliteration": "ṣ",
+          "ipa": "sˤ",
+          "makhraj_id": "tongue",
+          "makhraj_en": "Tip of tongue near the edges of the lower front teeth",
+          "makhraj_ur": "زبان کی نوک نیچے کے اگلے دانتوں کے کنارے کے قریب",
+          "weight": "heavy",
+          "laam_class": "shamsi",
+          "qalqalah": false,
+          "similar_letters": [
+            "س",
+            "ث"
+          ],
+          "tip_en": "Heavy: raise the back of the tongue.",
+          "tip_ur": "پُر پڑھیں: زبان کا پچھلا حصہ اٹھائیں۔",
+          "example_word": {
+            "ar": "صِرَاطَ",
+            "meaning_en": "path",
+            "meaning_ur": "راستہ",
+            "ref": "1:7"
           }
         },
         {
@@ -166,6 +461,28 @@
             "initial": "ضـ",
             "medial": "ـضـ",
             "final": "ـض"
+          },
+          "order": 15,
+          "audio_key": "letter_15",
+          "transliteration": "ḍ",
+          "ipa": "dˤ",
+          "makhraj_id": "tongue",
+          "makhraj_en": "Side of tongue against the upper molars",
+          "makhraj_ur": "زبان کا کنارہ اوپر کی داڑھوں سے",
+          "weight": "heavy",
+          "laam_class": "shamsi",
+          "qalqalah": false,
+          "similar_letters": [
+            "د",
+            "ظ"
+          ],
+          "tip_en": "Heavy; it comes from the side, not the tip.",
+          "tip_ur": "پُر؛ نوک سے نہیں، کنارے سے ادا ہوتا ہے۔",
+          "example_word": {
+            "ar": "ضَلَّ",
+            "meaning_en": "went astray",
+            "meaning_ur": "بھٹک گیا",
+            "ref": "2:108"
           }
         },
         {
@@ -177,6 +494,27 @@
             "initial": "طـ",
             "medial": "ـطـ",
             "final": "ـط"
+          },
+          "order": 16,
+          "audio_key": "letter_16",
+          "transliteration": "ṭ",
+          "ipa": "tˤ",
+          "makhraj_id": "tongue",
+          "makhraj_en": "Tip of tongue on the roots of the upper front teeth",
+          "makhraj_ur": "زبان کی نوک اوپر کے اگلے دانتوں کی جڑ سے",
+          "weight": "heavy",
+          "laam_class": "shamsi",
+          "qalqalah": true,
+          "similar_letters": [
+            "ت"
+          ],
+          "tip_en": "Heavy and strong.",
+          "tip_ur": "پُر اور قوی۔",
+          "example_word": {
+            "ar": "طَعَامِ",
+            "meaning_en": "food",
+            "meaning_ur": "کھانا",
+            "ref": "69:34"
           }
         },
         {
@@ -188,6 +526,28 @@
             "initial": "ظـ",
             "medial": "ـظـ",
             "final": "ـظ"
+          },
+          "order": 17,
+          "audio_key": "letter_17",
+          "transliteration": "ẓ",
+          "ipa": "ðˤ",
+          "makhraj_id": "tongue",
+          "makhraj_en": "Tip of tongue on the edges of the upper front teeth",
+          "makhraj_ur": "زبان کی نوک اوپر کے اگلے دانتوں کے کنارے سے",
+          "weight": "heavy",
+          "laam_class": "shamsi",
+          "qalqalah": false,
+          "similar_letters": [
+            "ذ",
+            "ز"
+          ],
+          "tip_en": "A heavy form of ذ.",
+          "tip_ur": "ذ کی پُر آواز۔",
+          "example_word": {
+            "ar": "ظَلَمَ",
+            "meaning_en": "did wrong",
+            "meaning_ur": "ظلم کیا",
+            "ref": "2:231"
           }
         },
         {
@@ -199,6 +559,27 @@
             "initial": "عـ",
             "medial": "ـعـ",
             "final": "ـع"
+          },
+          "order": 18,
+          "audio_key": "letter_18",
+          "transliteration": "ʿ",
+          "ipa": "ʕ",
+          "makhraj_id": "throat_middle",
+          "makhraj_en": "Middle of the throat",
+          "makhraj_ur": "حلق کا درمیان",
+          "weight": "light",
+          "laam_class": "qamari",
+          "qalqalah": false,
+          "similar_letters": [
+            "ء"
+          ],
+          "tip_en": "Squeeze the middle of the throat; not a hamzah.",
+          "tip_ur": "حلق کے درمیان سے دبا کر؛ ہمزہ نہ بنے۔",
+          "example_word": {
+            "ar": "عَبْدٌ",
+            "meaning_en": "a servant",
+            "meaning_ur": "بندہ",
+            "ref": "43:59"
           }
         },
         {
@@ -210,6 +591,27 @@
             "initial": "غـ",
             "medial": "ـغـ",
             "final": "ـغ"
+          },
+          "order": 19,
+          "audio_key": "letter_19",
+          "transliteration": "gh",
+          "ipa": "ɣ",
+          "makhraj_id": "throat_upper",
+          "makhraj_en": "Upper throat, nearest the mouth",
+          "makhraj_ur": "حلق کا منہ سے قریب حصہ",
+          "weight": "heavy",
+          "laam_class": "qamari",
+          "qalqalah": false,
+          "similar_letters": [
+            "خ"
+          ],
+          "tip_en": "Heavy, like a gentle gargle.",
+          "tip_ur": "پُر، غرغرہ جیسی نرم آواز۔",
+          "example_word": {
+            "ar": "غَفُورٌ",
+            "meaning_en": "Most Forgiving",
+            "meaning_ur": "بہت بخشنے والا",
+            "ref": "2:173"
           }
         },
         {
@@ -221,6 +623,25 @@
             "initial": "فـ",
             "medial": "ـفـ",
             "final": "ـف"
+          },
+          "order": 20,
+          "audio_key": "letter_20",
+          "transliteration": "f",
+          "ipa": "f",
+          "makhraj_id": "lips",
+          "makhraj_en": "Inside of lower lip on the edges of the upper front teeth",
+          "makhraj_ur": "نیچے کے ہونٹ کا اندرونی حصہ اور اوپر کے دانتوں کے کنارے",
+          "weight": "light",
+          "laam_class": "qamari",
+          "qalqalah": false,
+          "similar_letters": [],
+          "tip_en": "Let the breath flow.",
+          "tip_ur": "سانس جاری رہے۔",
+          "example_word": {
+            "ar": "فِيهَا",
+            "meaning_en": "in it",
+            "meaning_ur": "اس میں",
+            "ref": "2:25"
           }
         },
         {
@@ -232,6 +653,27 @@
             "initial": "قـ",
             "medial": "ـقـ",
             "final": "ـق"
+          },
+          "order": 21,
+          "audio_key": "letter_21",
+          "transliteration": "q",
+          "ipa": "q",
+          "makhraj_id": "tongue",
+          "makhraj_en": "Back of tongue against the soft palate",
+          "makhraj_ur": "زبان کی جڑ اور تالو کا نرم حصہ",
+          "weight": "heavy",
+          "laam_class": "qamari",
+          "qalqalah": true,
+          "similar_letters": [
+            "ک"
+          ],
+          "tip_en": "Heavy, from further back than ک.",
+          "tip_ur": "پُر؛ ک سے پیچھے سے ادا کریں۔",
+          "example_word": {
+            "ar": "قَالَ",
+            "meaning_en": "he said",
+            "meaning_ur": "اس نے کہا",
+            "ref": "2:30"
           }
         },
         {
@@ -243,6 +685,27 @@
             "initial": "کـ",
             "medial": "ـکـ",
             "final": "ـک"
+          },
+          "order": 22,
+          "audio_key": "letter_22",
+          "transliteration": "k",
+          "ipa": "k",
+          "makhraj_id": "tongue",
+          "makhraj_en": "Back of tongue, slightly forward of qaaf",
+          "makhraj_ur": "زبان کی جڑ، قاف سے ذرا آگے",
+          "weight": "light",
+          "laam_class": "qamari",
+          "qalqalah": false,
+          "similar_letters": [
+            "ق"
+          ],
+          "tip_en": "Light, unlike ق.",
+          "tip_ur": "ق کے برعکس باریک۔",
+          "example_word": {
+            "ar": "كَانَ",
+            "meaning_en": "was",
+            "meaning_ur": "تھا",
+            "ref": "2:75"
           }
         },
         {
@@ -254,6 +717,25 @@
             "initial": "لـ",
             "medial": "ـلـ",
             "final": "ـل"
+          },
+          "order": 23,
+          "audio_key": "letter_23",
+          "transliteration": "l",
+          "ipa": "l",
+          "makhraj_id": "tongue",
+          "makhraj_en": "Edge of the front of the tongue against the upper gums",
+          "makhraj_ur": "زبان کا اگلا کنارہ اور اوپر کے مسوڑھے",
+          "weight": "variable",
+          "laam_class": "shamsi",
+          "qalqalah": false,
+          "similar_letters": [],
+          "tip_en": "Light, except in the name Allah after fatha or damma.",
+          "tip_ur": "باریک، سوائے لفظ اللہ میں زبر یا پیش کے بعد۔",
+          "example_word": {
+            "ar": "لَكُمْ",
+            "meaning_en": "for you",
+            "meaning_ur": "تمہارے لیے",
+            "ref": "2:22"
           }
         },
         {
@@ -265,6 +747,27 @@
             "initial": "مـ",
             "medial": "ـمـ",
             "final": "ـم"
+          },
+          "order": 24,
+          "audio_key": "letter_24",
+          "transliteration": "m",
+          "ipa": "m",
+          "makhraj_id": "lips",
+          "makhraj_en": "Dry part of both lips pressed together",
+          "makhraj_ur": "دونوں ہونٹوں کا خشک حصہ ملانے سے",
+          "weight": "light",
+          "laam_class": "qamari",
+          "qalqalah": false,
+          "similar_letters": [
+            "ب"
+          ],
+          "tip_en": "Close the lips; hum through the nose with shaddah.",
+          "tip_ur": "ہونٹ بند کریں؛ تشدید میں غنہ کریں۔",
+          "example_word": {
+            "ar": "مَالِكِ",
+            "meaning_en": "Master",
+            "meaning_ur": "مالک",
+            "ref": "1:4"
           }
         },
         {
@@ -276,6 +779,25 @@
             "initial": "نـ",
             "medial": "ـنـ",
             "final": "ـن"
+          },
+          "order": 25,
+          "audio_key": "letter_25",
+          "transliteration": "n",
+          "ipa": "n",
+          "makhraj_id": "tongue",
+          "makhraj_en": "Tip of tongue against the upper gums",
+          "makhraj_ur": "زبان کی نوک اور اوپر کے مسوڑھے",
+          "weight": "light",
+          "laam_class": "shamsi",
+          "qalqalah": false,
+          "similar_letters": [],
+          "tip_en": "Has a nasal resonance.",
+          "tip_ur": "ناک میں ہلکی گونج۔",
+          "example_word": {
+            "ar": "نَصْرُ",
+            "meaning_en": "help",
+            "meaning_ur": "مدد",
+            "ref": "2:214"
           }
         },
         {
@@ -285,6 +807,25 @@
           "forms": {
             "isolated": "و",
             "final": "ـو"
+          },
+          "order": 26,
+          "audio_key": "letter_26",
+          "transliteration": "w",
+          "ipa": "w",
+          "makhraj_id": "lips",
+          "makhraj_en": "Rounding both lips",
+          "makhraj_ur": "دونوں ہونٹ گول کرنے سے",
+          "weight": "light",
+          "laam_class": "qamari",
+          "qalqalah": false,
+          "similar_letters": [],
+          "tip_en": "Round the lips without closing them.",
+          "tip_ur": "ہونٹ گول کریں، بند نہ کریں۔",
+          "example_word": {
+            "ar": "وَلَدٌ",
+            "meaning_en": "a child",
+            "meaning_ur": "اولاد",
+            "ref": "3:47"
           }
         },
         {
@@ -296,6 +837,27 @@
             "initial": "ہـ",
             "medial": "ـہـ",
             "final": "ـہ"
+          },
+          "order": 27,
+          "audio_key": "letter_27",
+          "transliteration": "h",
+          "ipa": "h",
+          "makhraj_id": "throat_deep",
+          "makhraj_en": "Deepest part of the throat",
+          "makhraj_ur": "حلق کا سب سے نچلا حصہ",
+          "weight": "light",
+          "laam_class": "qamari",
+          "qalqalah": false,
+          "similar_letters": [
+            "ح"
+          ],
+          "tip_en": "A light breath from deep in the throat.",
+          "tip_ur": "حلق کی گہرائی سے ہلکی آواز۔",
+          "example_word": {
+            "ar": "هُدًى",
+            "meaning_en": "guidance",
+            "meaning_ur": "ہدایت",
+            "ref": "2:2"
           }
         },
         {
@@ -305,7 +867,34 @@
           "forms": {
             "isolated": "ء",
             "final": "ـء"
-          }
+          },
+          "order": 28,
+          "audio_key": "letter_28",
+          "transliteration": "ʾ",
+          "ipa": "ʔ",
+          "makhraj_id": "throat_deep",
+          "makhraj_en": "Deepest part of the throat",
+          "makhraj_ur": "حلق کا سب سے نچلا حصہ",
+          "weight": "light",
+          "laam_class": "qamari",
+          "qalqalah": false,
+          "similar_letters": [
+            "ع"
+          ],
+          "tip_en": "A crisp stop of the voice.",
+          "tip_ur": "آواز جھٹکے سے رکے۔",
+          "example_word": {
+            "ar": "أَمَرَ",
+            "meaning_en": "He commanded",
+            "meaning_ur": "اس نے حکم دیا",
+            "ref": "2:27"
+          },
+          "seats": [
+            "أ",
+            "إ",
+            "ؤ",
+            "ئ"
+          ]
         },
         {
           "letter": "ی",
@@ -316,6 +905,25 @@
             "initial": "یـ",
             "medial": "ـیـ",
             "final": "ـی"
+          },
+          "order": 29,
+          "audio_key": "letter_29",
+          "transliteration": "y",
+          "ipa": "j",
+          "makhraj_id": "tongue",
+          "makhraj_en": "Middle of tongue against the palate",
+          "makhraj_ur": "زبان کا درمیان اور اوپر کا تالو",
+          "weight": "light",
+          "laam_class": "qamari",
+          "qalqalah": false,
+          "similar_letters": [],
+          "tip_en": "Also a madd letter after kasra.",
+          "tip_ur": "زیر کے بعد حرفِ مد بھی ہے۔",
+          "example_word": {
+            "ar": "يَوْمِ",
+            "meaning_en": "day",
+            "meaning_ur": "دن",
+            "ref": "1:4"
           }
         }
       ],
@@ -392,6 +1000,34 @@
             "و",
             "ی"
           ]
+        }
+      ],
+      "goal_en": "Recognise and pronounce all letters.",
+      "goal_ur": "تمام حروف پہچاننا اور ادا کرنا۔",
+      "teacher_tip_en": "Drill look-alike sounds in pairs.",
+      "teacher_tip_ur": "ملتی جلتی آوازوں کی جوڑیوں میں مشق کروائیں۔",
+      "quiz": [
+        {
+          "id": "q1_1",
+          "question_en": "Which letter comes from the lips?",
+          "question_ur": "کون سا حرف ہونٹوں سے ادا ہوتا ہے؟",
+          "options": [
+            "ق",
+            "ع",
+            "ب"
+          ],
+          "answer_index": 2
+        },
+        {
+          "id": "q1_2",
+          "question_en": "Which is a heavy letter?",
+          "question_ur": "کون سا حرف پُر ہے؟",
+          "options": [
+            "ص",
+            "س",
+            "ت"
+          ],
+          "answer_index": 0
         }
       ]
     },
@@ -759,6 +1395,34 @@
         "تحر",
         "سمع",
         "فقن"
+      ],
+      "goal_en": "Recognise letters inside joined shapes.",
+      "goal_ur": "جڑی ہوئی شکلوں میں حروف پہچاننا۔",
+      "teacher_tip_en": "Ask the child to name each letter, not read the word.",
+      "teacher_tip_ur": "بچے سے لفظ نہیں، ہر حرف کا نام پوچھیں۔",
+      "quiz": [
+        {
+          "id": "q2_1",
+          "question_en": "Which letter does not join the next one?",
+          "question_ur": "کون سا حرف اگلے حرف سے نہیں ملتا؟",
+          "options": [
+            "د",
+            "ب",
+            "س"
+          ],
+          "answer_index": 0
+        },
+        {
+          "id": "q2_2",
+          "question_en": "How many non-joining letters does this lesson list?",
+          "question_ur": "اس سبق میں نہ ملنے والے حروف کتنے ہیں؟",
+          "options": [
+            "4",
+            "6",
+            "8"
+          ],
+          "answer_index": 1
+        }
       ]
     },
     {
@@ -977,6 +1641,84 @@
         "بَتَ بِتِ بُتُ",
         "ثَجَ ثِجِ ثُجُ",
         "حَخَ حِخِ حُخُ"
+      ],
+      "word_practice": [
+        {
+          "ar": "خَلَقَ",
+          "meaning_en": "He created",
+          "meaning_ur": "اس نے پیدا کیا",
+          "ref": "2:29"
+        },
+        {
+          "ar": "كَتَبَ",
+          "meaning_en": "wrote",
+          "meaning_ur": "لکھا",
+          "ref": "2:187"
+        },
+        {
+          "ar": "جَعَلَ",
+          "meaning_en": "He made",
+          "meaning_ur": "اس نے بنایا",
+          "ref": "2:22"
+        },
+        {
+          "ar": "أَمَرَ",
+          "meaning_en": "He commanded",
+          "meaning_ur": "اس نے حکم دیا",
+          "ref": "2:27"
+        },
+        {
+          "ar": "حَسَدَ",
+          "meaning_en": "envied",
+          "meaning_ur": "حسد کیا",
+          "ref": "113:5"
+        },
+        {
+          "ar": "وَقَبَ",
+          "meaning_en": "settled (darkness)",
+          "meaning_ur": "چھا گیا",
+          "ref": "113:3"
+        },
+        {
+          "ar": "كَسَبَ",
+          "meaning_en": "earned",
+          "meaning_ur": "کمایا",
+          "ref": "2:81"
+        },
+        {
+          "ar": "خُلِقَ",
+          "meaning_en": "was created",
+          "meaning_ur": "پیدا کیا گیا",
+          "ref": "21:37"
+        }
+      ],
+      "goal_en": "Read letters with the three short vowels.",
+      "goal_ur": "تینوں حرکات کے ساتھ پڑھنا۔",
+      "teacher_tip_en": "Keep each harakah short; do not stretch.",
+      "teacher_tip_ur": "حرکت کو کھینچے بغیر پڑھائیں۔",
+      "quiz": [
+        {
+          "id": "q3_1",
+          "question_en": "Which mark is written below the letter?",
+          "question_ur": "کون سی حرکت حرف کے نیچے لگتی ہے؟",
+          "options": [
+            "َ",
+            "ِ",
+            "ُ"
+          ],
+          "answer_index": 1
+        },
+        {
+          "id": "q3_2",
+          "question_en": "What sound does damma give?",
+          "question_ur": "پیش کی آواز کیا ہے؟",
+          "options": [
+            "a",
+            "i",
+            "u"
+          ],
+          "answer_index": 2
+        }
       ]
     },
     {
@@ -1189,6 +1931,78 @@
         "جًا جٍ جٌ",
         "حًا حٍ حٌ",
         "خًا خٍ خٌ"
+      ],
+      "word_practice": [
+        {
+          "ar": "أَحَدٌ",
+          "meaning_en": "one",
+          "meaning_ur": "ایک",
+          "ref": "3:73"
+        },
+        {
+          "ar": "لَهَبٍ",
+          "meaning_en": "flame",
+          "meaning_ur": "شعلہ",
+          "ref": "111:1"
+        },
+        {
+          "ar": "مَسَدٍ",
+          "meaning_en": "palm fibre",
+          "meaning_ur": "کھجور کی چھال",
+          "ref": "111:5"
+        },
+        {
+          "ar": "عَمَدٍ",
+          "meaning_en": "pillars",
+          "meaning_ur": "ستون",
+          "ref": "13:2"
+        },
+        {
+          "ar": "أَبَدًا",
+          "meaning_en": "forever",
+          "meaning_ur": "ہمیشہ",
+          "ref": "2:95"
+        },
+        {
+          "ar": "كُتُبٌ",
+          "meaning_en": "books",
+          "meaning_ur": "کتابیں",
+          "ref": "98:3"
+        },
+        {
+          "ar": "سُرُرٌ",
+          "meaning_en": "couches",
+          "meaning_ur": "تخت",
+          "ref": "88:13"
+        }
+      ],
+      "goal_en": "Read the three tanween.",
+      "goal_ur": "تینوں تنوین پڑھنا۔",
+      "teacher_tip_en": "Show that the n sound is heard but no noon is written.",
+      "teacher_tip_ur": "بتائیں کہ نون کی آواز آتی ہے مگر لکھا نہیں جاتا۔",
+      "quiz": [
+        {
+          "id": "q4_1",
+          "question_en": "Tanween adds which sound?",
+          "question_ur": "تنوین سے کون سی آواز آتی ہے؟",
+          "options": [
+            "m",
+            "l",
+            "n"
+          ],
+          "answer_index": 2
+        },
+        {
+          "id": "q4_2",
+          "question_en": "Which is kasratain?",
+          "question_ur": "دو زیر کون سے ہیں؟",
+          "options": [
+            "بٍ",
+            "بً",
+            "بٌ"
+          ],
+          "answer_index": 0
+        }
       ]
     },
     {
@@ -1197,7 +2011,7 @@
       "title_ur": "کھڑی حرکات",
       "title_ar": "الحركات القائمة",
       "description_en": "Standing fatha, standing kasra and inverted damma are held for two counts (madd).",
-      "description_ur": "کھڑی زبر، کھڑی زیر اور الٹی پیش کو دو الف کے برابر کھینچ کر پڑھا جاتا ہے۔",
+      "description_ur": "کھڑی زبر، کھڑی زیر اور الٹی پیش کو ایک الف (دو حرکات) کے برابر کھینچ کر پڑھا جاتا ہے۔",
       "rules": [
         {
           "mark": "ٰ",
@@ -1403,6 +2217,66 @@
         "ثٰ ثٖ ثٗ",
         "جٰ جٖ جٗ",
         "حٰ حٖ حٗ"
+      ],
+      "word_practice": [
+        {
+          "ar": "هَٰذَا",
+          "meaning_en": "this",
+          "meaning_ur": "یہ",
+          "ref": "2:25"
+        },
+        {
+          "ar": "ذَٰلِكَ",
+          "meaning_en": "that",
+          "meaning_ur": "وہ",
+          "ref": "2:2"
+        },
+        {
+          "ar": "إِلَٰهَ",
+          "meaning_en": "god",
+          "meaning_ur": "معبود",
+          "ref": "2:163"
+        },
+        {
+          "ar": "الرَّحْمَٰنِ",
+          "meaning_en": "the Most Merciful",
+          "meaning_ur": "بہت مہربان",
+          "ref": "1:1"
+        },
+        {
+          "ar": "أُولَٰئِكَ",
+          "meaning_en": "those",
+          "meaning_ur": "وہ لوگ",
+          "ref": "2:5"
+        }
+      ],
+      "goal_en": "Read standing vowels for two counts.",
+      "goal_ur": "کھڑی حرکات دو حرکات کے برابر پڑھنا۔",
+      "teacher_tip_en": "Count on fingers to keep length even.",
+      "teacher_tip_ur": "انگلیوں پر گن کر مقدار برابر رکھیں۔",
+      "quiz": [
+        {
+          "id": "q5_1",
+          "question_en": "How long is a standing fatha?",
+          "question_ur": "کھڑی زبر کتنی لمبی ہوتی ہے؟",
+          "options": [
+            "2 counts",
+            "1 count",
+            "6 counts"
+          ],
+          "answer_index": 0
+        },
+        {
+          "id": "q5_2",
+          "question_en": "Which has an inverted damma?",
+          "question_ur": "الٹی پیش کس پر ہے؟",
+          "options": [
+            "بُ",
+            "بٗ",
+            "بٰ"
+          ],
+          "answer_index": 1
+        }
       ]
     },
     {
@@ -1411,7 +2285,7 @@
       "title_ur": "حروفِ مد",
       "title_ar": "حروف المد",
       "description_en": "Alif after fatha, Waw (sakin) after damma and Yaa (sakin) after kasra are stretched for two counts.",
-      "description_ur": "زبر کے بعد الف، پیش کے بعد واؤ ساکن اور زیر کے بعد یا ساکن کو دو الف کے برابر کھینچا جاتا ہے۔",
+      "description_ur": "زبر کے بعد الف، پیش کے بعد واؤ ساکن اور زیر کے بعد یا ساکن کو ایک الف (دو حرکات) کے برابر کھینچا جاتا ہے۔",
       "rules": [
         {
           "pattern": "بَا",
@@ -1596,6 +2470,66 @@
         "ثَا ثُو ثِي",
         "جَا جُو جِي",
         "حَا حُو حِي"
+      ],
+      "word_practice": [
+        {
+          "ar": "قَالَ",
+          "meaning_en": "he said",
+          "meaning_ur": "اس نے کہا",
+          "ref": "2:30"
+        },
+        {
+          "ar": "كَانَ",
+          "meaning_en": "was",
+          "meaning_ur": "تھا",
+          "ref": "2:75"
+        },
+        {
+          "ar": "يَقُولُ",
+          "meaning_en": "he says",
+          "meaning_ur": "وہ کہتا ہے",
+          "ref": "2:8"
+        },
+        {
+          "ar": "قِيلَ",
+          "meaning_en": "it was said",
+          "meaning_ur": "کہا گیا",
+          "ref": "2:11"
+        },
+        {
+          "ar": "فِيهَا",
+          "meaning_en": "in it",
+          "meaning_ur": "اس میں",
+          "ref": "2:25"
+        }
+      ],
+      "goal_en": "Lengthen the three madd letters correctly.",
+      "goal_ur": "تینوں حروفِ مد درست کھینچنا۔",
+      "teacher_tip_en": "Contrast a short and a long pair, such as بَ and بَا.",
+      "teacher_tip_ur": "چھوٹی اور لمبی آواز کا فرق سنائیں، جیسے بَ اور بَا۔",
+      "quiz": [
+        {
+          "id": "q6_1",
+          "question_en": "Which letter makes madd after damma?",
+          "question_ur": "پیش کے بعد کون سا حرفِ مد آتا ہے؟",
+          "options": [
+            "ا",
+            "و",
+            "ی"
+          ],
+          "answer_index": 1
+        },
+        {
+          "id": "q6_2",
+          "question_en": "Which is stretched?",
+          "question_ur": "کس کو کھینچیں گے؟",
+          "options": [
+            "بَ",
+            "بِ",
+            "بَا"
+          ],
+          "answer_index": 2
+        }
       ]
     },
     {
@@ -1758,6 +2692,66 @@
         "بَيْتٍ",
         "قَوْلٍ",
         "خَيْرٍ"
+      ],
+      "word_practice": [
+        {
+          "ar": "خَوْفٍ",
+          "meaning_en": "fear",
+          "meaning_ur": "خوف",
+          "ref": "10:83"
+        },
+        {
+          "ar": "بَيْتٍ",
+          "meaning_en": "house",
+          "meaning_ur": "گھر",
+          "ref": "3:96"
+        },
+        {
+          "ar": "يَوْمِ",
+          "meaning_en": "day",
+          "meaning_ur": "دن",
+          "ref": "1:4"
+        },
+        {
+          "ar": "قُرَيْشٍ",
+          "meaning_en": "Quraysh",
+          "meaning_ur": "قریش",
+          "ref": "106:1"
+        },
+        {
+          "ar": "وَالصَّيْفِ",
+          "meaning_en": "and summer",
+          "meaning_ur": "اور گرمی",
+          "ref": "106:2"
+        }
+      ],
+      "goal_en": "Read leen sounds softly.",
+      "goal_ur": "حروفِ لین نرمی سے پڑھنا۔",
+      "teacher_tip_en": "Do not turn بَوْ into بُو.",
+      "teacher_tip_ur": "بَوْ کو بُو نہ بننے دیں۔",
+      "quiz": [
+        {
+          "id": "q7_1",
+          "question_en": "Which is a leen sound?",
+          "question_ur": "لین کی آواز کون سی ہے؟",
+          "options": [
+            "بُوْ",
+            "بَا",
+            "بَوْ"
+          ],
+          "answer_index": 2
+        },
+        {
+          "id": "q7_2",
+          "question_en": "Leen letters come after which mark?",
+          "question_ur": "حروفِ لین کس حرکت کے بعد آتے ہیں؟",
+          "options": [
+            "َ",
+            "ِ",
+            "ُ"
+          ],
+          "answer_index": 0
+        }
       ]
     },
     {
@@ -1945,6 +2939,78 @@
         "اَجْ اِجْ اُجْ",
         "اَحْ اِحْ اُحْ",
         "اَخْ اِخْ اُخْ"
+      ],
+      "word_practice": [
+        {
+          "ar": "قُلْ",
+          "meaning_en": "say",
+          "meaning_ur": "کہو",
+          "ref": "2:80"
+        },
+        {
+          "ar": "لَمْ",
+          "meaning_en": "not",
+          "meaning_ur": "نہیں",
+          "ref": "2:6"
+        },
+        {
+          "ar": "يَلِدْ",
+          "meaning_en": "He begets",
+          "meaning_ur": "اس نے جنا",
+          "ref": "112:3"
+        },
+        {
+          "ar": "أَمْ",
+          "meaning_en": "or",
+          "meaning_ur": "یا",
+          "ref": "2:6"
+        },
+        {
+          "ar": "أَنْعَمْتَ",
+          "meaning_en": "You favoured",
+          "meaning_ur": "تو نے انعام کیا",
+          "ref": "1:7"
+        },
+        {
+          "ar": "الْحَمْدُ",
+          "meaning_en": "all praise",
+          "meaning_ur": "تمام تعریف",
+          "ref": "1:2"
+        }
+      ],
+      "ayah_practice": [
+        {
+          "ar": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+          "ref": "112:3"
+        }
+      ],
+      "goal_en": "Join a sakin letter to the one before it.",
+      "goal_ur": "ساکن حرف کو پچھلے حرف سے ملانا۔",
+      "teacher_tip_en": "Qalqalah letters bounce; others stay still.",
+      "teacher_tip_ur": "قلقلہ کے حروف کے سوا باقی میں ہلنے نہ دیں۔",
+      "quiz": [
+        {
+          "id": "q8_1",
+          "question_en": "A sakin letter has:",
+          "question_ur": "ساکن حرف پر ہوتا ہے:",
+          "options": [
+            "ْ",
+            "َ",
+            "ّ"
+          ],
+          "answer_index": 0
+        },
+        {
+          "id": "q8_2",
+          "question_en": "A sakin letter is read with:",
+          "question_ur": "ساکن حرف کس کے ساتھ پڑھا جاتا ہے؟",
+          "options": [
+            "the letter after",
+            "the letter before",
+            "no other letter"
+          ],
+          "answer_index": 1
+        }
       ]
     },
     {
@@ -2134,6 +3200,82 @@
         "اِنَّ",
         "اَنَّ",
         "جَنَّةٌ"
+      ],
+      "word_practice": [
+        {
+          "ar": "رَبِّ",
+          "meaning_en": "Lord",
+          "meaning_ur": "رب",
+          "ref": "1:2"
+        },
+        {
+          "ar": "إِنَّ",
+          "meaning_en": "indeed",
+          "meaning_ur": "بے شک",
+          "ref": "2:6"
+        },
+        {
+          "ar": "ثُمَّ",
+          "meaning_en": "then",
+          "meaning_ur": "پھر",
+          "ref": "2:28"
+        },
+        {
+          "ar": "تَبَّتْ",
+          "meaning_en": "perished",
+          "meaning_ur": "ٹوٹ گئے",
+          "ref": "111:1"
+        },
+        {
+          "ar": "كُلِّ",
+          "meaning_en": "every",
+          "meaning_ur": "ہر",
+          "ref": "2:20"
+        },
+        {
+          "ar": "الصَّمَدُ",
+          "meaning_en": "the Self-Sufficient",
+          "meaning_ur": "بے نیاز",
+          "ref": "112:2"
+        }
+      ],
+      "ayah_practice": [
+        {
+          "ar": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ",
+          "ref": "114:1"
+        },
+        {
+          "ar": "مِنَ الْجِنَّةِ وَالنَّاسِ",
+          "ref": "114:6"
+        }
+      ],
+      "goal_en": "Read doubled letters.",
+      "goal_ur": "مشدد حرف پڑھنا۔",
+      "teacher_tip_en": "Noon and meem with shaddah take ghunnah.",
+      "teacher_tip_ur": "نون اور میم مشدد پر غنہ کروائیں۔",
+      "quiz": [
+        {
+          "id": "q9_1",
+          "question_en": "Shaddah means the letter is:",
+          "question_ur": "تشدید کا مطلب ہے حرف:",
+          "options": [
+            "silent",
+            "doubled",
+            "stretched"
+          ],
+          "answer_index": 1
+        },
+        {
+          "id": "q9_2",
+          "question_en": "Which word has a shaddah?",
+          "question_ur": "کس لفظ میں تشدید ہے؟",
+          "options": [
+            "قُلْ",
+            "قَالَ",
+            "رَبِّ"
+          ],
+          "answer_index": 2
+        }
       ]
     },
     {
@@ -2188,6 +3330,44 @@
             "مِنْ لَدُنْهُ",
             "مِنْ وَالٍ",
             "مِنْ نُورٍ"
+          ],
+          "with_ghunnah_letters": [
+            "ی",
+            "ن",
+            "م",
+            "و"
+          ],
+          "without_ghunnah_letters": [
+            "ل",
+            "ر"
+          ],
+          "exception_en": "If the noon sakin and ی or و are in the same word, read the noon clearly (Izhar Mutlaq).",
+          "exception_ur": "اگر نون ساکن اور ی یا و ایک ہی لفظ میں ہوں تو نون کو ظاہر کر کے پڑھیں (اظہارِ مطلق)۔",
+          "exception_examples": [
+            {
+              "ar": "الدُّنْيَا",
+              "meaning_en": "the world",
+              "meaning_ur": "دنیا",
+              "ref": "2:85"
+            },
+            {
+              "ar": "صِنْوَانٌ",
+              "meaning_en": "palms from one root",
+              "meaning_ur": "ایک جڑ والے درخت",
+              "ref": "13:4"
+            },
+            {
+              "ar": "قِنْوَانٌ",
+              "meaning_en": "date clusters",
+              "meaning_ur": "خوشے",
+              "ref": "6:99"
+            },
+            {
+              "ar": "بُنْيَانٌ",
+              "meaning_en": "a structure",
+              "meaning_ur": "عمارت",
+              "ref": "61:4"
+            }
           ]
         },
         {
@@ -2238,6 +3418,45 @@
             "مِنْ كُلِّ"
           ]
         }
+      ],
+      "goal_en": "Apply the four noon sakin rules.",
+      "goal_ur": "نون ساکن کے چاروں احکام لاگو کرنا۔",
+      "teacher_tip_en": "Have the child find the next letter first.",
+      "teacher_tip_ur": "پہلے اگلا حرف پہچاننے کو کہیں۔",
+      "quiz": [
+        {
+          "id": "q10_1",
+          "question_en": "Noon sakin before ب is:",
+          "question_ur": "ب سے پہلے نون ساکن:",
+          "options": [
+            "Izhar",
+            "Idgham",
+            "Iqlab"
+          ],
+          "answer_index": 2
+        },
+        {
+          "id": "q10_2",
+          "question_en": "Noon sakin before ع is:",
+          "question_ur": "ع سے پہلے نون ساکن:",
+          "options": [
+            "Izhar",
+            "Ikhfa",
+            "Iqlab"
+          ],
+          "answer_index": 0
+        },
+        {
+          "id": "q10_3",
+          "question_en": "Noon sakin before ت is:",
+          "question_ur": "ت سے پہلے نون ساکن:",
+          "options": [
+            "Idgham",
+            "Ikhfa",
+            "Izhar"
+          ],
+          "answer_index": 1
+        }
       ]
     },
     {
@@ -2287,7 +3506,63 @@
             "لَهُمْ فِيهَا",
             "عَلَيْهِمْ وَلَا",
             "أَنْعَمْتَ"
+          ],
+          "letters_list": [
+            "ت",
+            "ث",
+            "ج",
+            "ح",
+            "خ",
+            "د",
+            "ذ",
+            "ر",
+            "ز",
+            "س",
+            "ش",
+            "ص",
+            "ض",
+            "ط",
+            "ظ",
+            "ع",
+            "غ",
+            "ف",
+            "ق",
+            "ک",
+            "ل",
+            "ن",
+            "و",
+            "ہ",
+            "ء",
+            "ی"
           ]
+        }
+      ],
+      "goal_en": "Apply the three meem sakin rules.",
+      "goal_ur": "میم ساکن کے تینوں احکام لاگو کرنا۔",
+      "teacher_tip_en": "Watch for ف and و: keep the meem clear.",
+      "teacher_tip_ur": "ف اور و سے پہلے میم صاف رکھیں۔",
+      "quiz": [
+        {
+          "id": "q11_1",
+          "question_en": "Meem sakin before ب is:",
+          "question_ur": "ب سے پہلے میم ساکن:",
+          "options": [
+            "Ikhfa Shafawi",
+            "Idgham Shafawi",
+            "Izhar Shafawi"
+          ],
+          "answer_index": 0
+        },
+        {
+          "id": "q11_2",
+          "question_en": "Meem sakin before م is:",
+          "question_ur": "م سے پہلے میم ساکن:",
+          "options": [
+            "Ikhfa Shafawi",
+            "Idgham Shafawi",
+            "Izhar Shafawi"
+          ],
+          "answer_index": 1
         }
       ]
     },
@@ -2315,6 +3590,58 @@
         "يَقْطَعُونَ",
         "يَبْدَأُ",
         "الْحَجُّ"
+      ],
+      "ayah_practice": [
+        {
+          "ar": "قُلْ هُوَ اللَّهُ أَحَدٌ",
+          "ref": "112:1"
+        },
+        {
+          "ar": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ",
+          "ref": "113:1"
+        }
+      ],
+      "levels": [
+        {
+          "id": "sughra",
+          "name_en": "Minor (sakin in the middle)",
+          "name_ur": "قلقلہ صغریٰ",
+          "example": "يَقْطَعُونَ"
+        },
+        {
+          "id": "kubra",
+          "name_en": "Major (stopping on the letter)",
+          "name_ur": "قلقلہ کبریٰ",
+          "example": "أَحَدٌ"
+        }
+      ],
+      "goal_en": "Produce qalqalah correctly.",
+      "goal_ur": "قلقلہ درست ادا کرنا۔",
+      "teacher_tip_en": "The bounce must not sound like an added vowel.",
+      "teacher_tip_ur": "گونج حرکت نہ بن جائے۔",
+      "quiz": [
+        {
+          "id": "q12_1",
+          "question_en": "Which is a qalqalah letter?",
+          "question_ur": "قلقلہ کا حرف کون سا ہے؟",
+          "options": [
+            "ت",
+            "ط",
+            "ک"
+          ],
+          "answer_index": 1
+        },
+        {
+          "id": "q12_2",
+          "question_en": "How many qalqalah letters are there?",
+          "question_ur": "قلقلہ کے حروف کتنے ہیں؟",
+          "options": [
+            "4",
+            "6",
+            "5"
+          ],
+          "answer_index": 2
+        }
       ]
     },
     {
@@ -2379,6 +3706,34 @@
             "الصَّبْرُ"
           ]
         }
+      ],
+      "goal_en": "Tell sun and moon letters apart.",
+      "goal_ur": "شمسی اور قمری حروف میں فرق کرنا۔",
+      "teacher_tip_en": "A shaddah after ال is the clue for shamsi.",
+      "teacher_tip_ur": "ال کے بعد تشدید شمسی کی علامت ہے۔",
+      "quiz": [
+        {
+          "id": "q13_1",
+          "question_en": "الشَّمْسُ has which laam?",
+          "question_ur": "الشَّمْسُ میں کون سا لام ہے؟",
+          "options": [
+            "Qamari",
+            "Meem",
+            "Shamsi"
+          ],
+          "answer_index": 2
+        },
+        {
+          "id": "q13_2",
+          "question_en": "Which is a moon letter?",
+          "question_ur": "قمری حرف کون سا ہے؟",
+          "options": [
+            "ق",
+            "ش",
+            "ن"
+          ],
+          "answer_index": 0
+        }
       ]
     },
     {
@@ -2412,6 +3767,282 @@
           "ur": "گول تا ہا میں بدل جاتی ہے",
           "example_connected": "رَحْمَةٌ",
           "example_stopped": "رَحْمَهْ"
+        }
+      ],
+      "ayah_practice": [
+        {
+          "ar": "اللَّهُ الصَّمَدُ",
+          "ref": "112:2"
+        },
+        {
+          "ar": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+          "ref": "1:5"
+        }
+      ],
+      "rules_note_en": "Ta marbuta becomes ha even when it carries fathatain.",
+      "rules_note_ur": "گول تا پر دو زبر ہوں تب بھی وقف میں ہا پڑھی جاتی ہے۔",
+      "goal_en": "Stop correctly at the end of a phrase.",
+      "goal_ur": "وقف درست کرنا۔",
+      "teacher_tip_en": "Practise with short surahs.",
+      "teacher_tip_ur": "چھوٹی سورتوں سے مشق کروائیں۔",
+      "quiz": [
+        {
+          "id": "q14_1",
+          "question_en": "When stopping on رَحْمَةٌ, ة becomes:",
+          "question_ur": "رَحْمَةٌ پر وقف میں ة بنتی ہے:",
+          "options": [
+            "ہ",
+            "ت",
+            "ا"
+          ],
+          "answer_index": 0
+        },
+        {
+          "id": "q14_2",
+          "question_en": "Fathatain on غَفُورًا becomes:",
+          "question_ur": "غَفُورًا کے دو زبر بنتے ہیں:",
+          "options": [
+            "sukoon",
+            "alif",
+            "shaddah"
+          ],
+          "answer_index": 1
+        }
+      ]
+    }
+  ],
+  "extra_lessons": [
+    {
+      "id": 15,
+      "title_en": "Disjointed Letters (Muqatta'at)",
+      "title_ur": "حروفِ مقطعات",
+      "title_ar": "الحروف المقطعة",
+      "description_en": "Letters that open some surahs; each is read by its name.",
+      "description_ur": "بعض سورتوں کے شروع کے حروف، جو اپنے ناموں سے پڑھے جاتے ہیں۔",
+      "items": [
+        {
+          "text": "الم",
+          "reading_ur": "الف لام میم",
+          "surahs": [
+            2,
+            3,
+            29,
+            30,
+            31,
+            32
+          ]
+        },
+        {
+          "text": "المص",
+          "reading_ur": "الف لام میم صاد",
+          "surahs": [
+            7
+          ]
+        },
+        {
+          "text": "الر",
+          "reading_ur": "الف لام را",
+          "surahs": [
+            10,
+            11,
+            12,
+            14,
+            15
+          ]
+        },
+        {
+          "text": "المر",
+          "reading_ur": "الف لام میم را",
+          "surahs": [
+            13
+          ]
+        },
+        {
+          "text": "كهيعص",
+          "reading_ur": "کاف ہا یا عین صاد",
+          "surahs": [
+            19
+          ]
+        },
+        {
+          "text": "طه",
+          "reading_ur": "طا ہا",
+          "surahs": [
+            20
+          ]
+        },
+        {
+          "text": "طسم",
+          "reading_ur": "طا سین میم",
+          "surahs": [
+            26,
+            28
+          ]
+        },
+        {
+          "text": "طس",
+          "reading_ur": "طا سین",
+          "surahs": [
+            27
+          ]
+        },
+        {
+          "text": "يس",
+          "reading_ur": "یا سین",
+          "surahs": [
+            36
+          ]
+        },
+        {
+          "text": "ص",
+          "reading_ur": "صاد",
+          "surahs": [
+            38
+          ]
+        },
+        {
+          "text": "حم",
+          "reading_ur": "حا میم",
+          "surahs": [
+            40,
+            41,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        {
+          "text": "حم عسق",
+          "reading_ur": "حا میم عین سین قاف",
+          "surahs": [
+            42
+          ]
+        },
+        {
+          "text": "ق",
+          "reading_ur": "قاف",
+          "surahs": [
+            50
+          ]
+        },
+        {
+          "text": "ن",
+          "reading_ur": "نون",
+          "surahs": [
+            68
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title_en": "Types of Madd",
+      "title_ur": "مد کی اقسام",
+      "title_ar": "أنواع المد",
+      "description_en": "Longer stretching caused by a hamzah or a sukoon after a madd letter. Lengths are for the common Hafs recitation (Shatibiyyah).",
+      "description_ur": "حرفِ مد کے بعد ہمزہ یا سکون آنے سے مد لمبی ہوتی ہے۔ مقدار روایتِ حفص (طریقِ شاطبیہ) کے مطابق ہے۔",
+      "rules": [
+        {
+          "id": "muttasil",
+          "name_en": "Madd Muttasil",
+          "name_ur": "مد متصل",
+          "counts": "4-5",
+          "how_en": "Hamzah follows in the same word.",
+          "how_ur": "ہمزہ اسی لفظ میں ہو۔",
+          "examples": [
+            "جَاءَ",
+            "السَّمَاءِ"
+          ]
+        },
+        {
+          "id": "munfasil",
+          "name_en": "Madd Munfasil",
+          "name_ur": "مد منفصل",
+          "counts": "4-5",
+          "how_en": "Hamzah starts the next word.",
+          "how_ur": "ہمزہ اگلے لفظ کے شروع میں ہو۔",
+          "examples": [
+            "إِنَّا أَعْطَيْنَاكَ"
+          ]
+        },
+        {
+          "id": "lazim",
+          "name_en": "Madd Lazim",
+          "name_ur": "مد لازم",
+          "counts": "6",
+          "how_en": "A permanent sukoon or shaddah follows.",
+          "how_ur": "بعد میں اصلی سکون یا تشدید ہو۔",
+          "examples": [
+            "الضَّالِّينَ",
+            "الْحَاقَّةُ"
+          ]
+        },
+        {
+          "id": "aarid",
+          "name_en": "Madd Aarid",
+          "name_ur": "مد عارض",
+          "counts": "2, 4 or 6",
+          "how_en": "A sukoon appears only because you stop.",
+          "how_ur": "وقف کی وجہ سے سکون آئے۔",
+          "examples": [
+            "الْعَالَمِينَ",
+            "نَسْتَعِينُ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title_en": "Heavy and Light Raa and Laam",
+      "title_ur": "را اور لام: پُر اور باریک",
+      "title_ar": "تفخيم وترقيق الراء واللام",
+      "description_en": "The basic cases; a teacher should cover the exceptions.",
+      "description_ur": "بنیادی صورتیں؛ مستثنیات استاد سے سیکھیں۔",
+      "rules": [
+        {
+          "id": "raa_heavy",
+          "name_en": "Heavy Raa",
+          "name_ur": "را پُر",
+          "how_en": "Raa with fatha or damma.",
+          "how_ur": "را پر زبر یا پیش ہو۔",
+          "examples": [
+            "رَبِّ",
+            "رُزِقُوا"
+          ]
+        },
+        {
+          "id": "raa_light",
+          "name_en": "Light Raa",
+          "name_ur": "را باریک",
+          "how_en": "Raa with kasra.",
+          "how_ur": "را کے نیچے زیر ہو۔",
+          "examples": [
+            "رِزْقًا",
+            "رِجَالٌ"
+          ]
+        },
+        {
+          "id": "allah_heavy",
+          "name_en": "Heavy Laam in Allah",
+          "name_ur": "لفظ اللہ کا لام پُر",
+          "how_en": "After fatha or damma.",
+          "how_ur": "زبر یا پیش کے بعد۔",
+          "examples": [
+            "قَالَ اللَّهُ",
+            "عَبْدُ اللَّهِ"
+          ]
+        },
+        {
+          "id": "allah_light",
+          "name_en": "Light Laam in Allah",
+          "name_ur": "لفظ اللہ کا لام باریک",
+          "how_en": "After kasra.",
+          "how_ur": "زیر کے بعد۔",
+          "examples": [
+            "بِسْمِ اللَّهِ",
+            "لِلَّهِ"
+          ]
         }
       ]
     }
